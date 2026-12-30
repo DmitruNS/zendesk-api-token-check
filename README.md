@@ -186,6 +186,8 @@ python -m unittest -v test_zendesk_check
 
 I can do the migration for a fixed price: every API token call moved to OAuth (`client_credentials` for internal scripts, a global OAuth client for apps other accounts install), refresh handling added where it's missing, each changed call run against a Zendesk account you choose (a sandbox or a test account) before the deadline. Open an issue titled "Migration help" with the scan output, and I'll reply with a price and a date.
 
+Fixed prices, the $49 audit and how ordering works are on one page: https://crewzo.dev/zendesk/
+
 ## License
 
 MIT
