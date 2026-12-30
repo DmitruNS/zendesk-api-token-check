@@ -1,0 +1,4 @@
+# Zendesk sync worker
+env:
+  ZENDESK_SUBDOMAIN: acme
+  ZD_API_TOKEN: ${{ secrets.ZD_API_TOKEN }}

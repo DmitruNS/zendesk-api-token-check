@@ -1,0 +1,14 @@
+{
+  "name": "Order Lookup",
+  "author": { "name": "Acme", "email": "dev@acme.example" },
+  "defaultLocale": "en",
+  "private": true,
+  "location": { "support": { "ticket_sidebar": { "url": "assets/iframe.html" } } },
+  "version": "1.4.0",
+  "frameworkVersion": "2.0",
+  "parameters": [
+    { "name": "agent_email", "type": "text", "required": true },
+    { "name": "api_token", "type": "text", "secure": true, "required": true },
+    { "name": "shop_password", "type": "password" }
+  ]
+}
